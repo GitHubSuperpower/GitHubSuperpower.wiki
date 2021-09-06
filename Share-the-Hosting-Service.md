@@ -1,0 +1,1 @@
+The Probot framework provides a way to host multiple applications with a single instance. For more details, see <https://probot.github.io/docs/deployment/#combining-apps>.
